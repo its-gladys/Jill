@@ -1,0 +1,147 @@
+* {
+  margin: 1;
+  padding: 1;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: linear-gradient(to right, #fff8ef, #f6e0ba);
+  color: #333;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 80px;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: 700;
+  color: #a0742f;
+}
+
+nav a {
+  text-decoration: none;
+  color: #333;
+  margin: 0 10px;
+  font-weight: 500;
+}
+
+.contact-btn {
+  background: #704a12;
+  color: rgb(243, 241, 237);
+  padding: 6px 14px;
+  border-radius: 6px;
+}
+
+/* Hero Section */
+.hero {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 80px 60px;
+  gap: 80px;
+}
+
+.profile-img img {
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  border: 5px solid #d4b48c;
+  object-fit: cover;
+}
+
+.content h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.content h1 span {
+  color: #a0742f;
+}
+
+.content h2 {
+  font-size: 22px;
+  margin-bottom: 15px;
+}
+
+.content .highlight {
+  color: #c59341;
+  font-weight: bold;
+}
+
+.content p {
+  max-width: 400px;
+  color: #555;
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+/* Social icons */
+.socials a {
+  text-decoration: none;
+  font-size: 22px;
+  margin-right: 10px;
+  color: #6a4313;
+}
+
+/* Button */
+.cv-btn {
+  background: #704a12;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.cv-btn:hover {
+  background: #8b5e2e;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+.box {
+  background-color: #fff;
+  border: 2px solid #333;
+  width: 250px; /* consistent width */
+  padding: 20px 15px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start; /* ensures text starts from top */
+  text-align: center;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  box-shadow: 2px 2px 8px rgba(0,0,0,0.15);
+  border-radius: 12px;
+
+  /* important part for long text */
+  height: auto;            /* expand based on content */
+  min-height: 180px;       /* still keeps decent size */
+  word-break: break-word;  /* break long words */
+  white-space: normal;     /* allow text wrapping */
+  overflow: visible;       /* allows full content inside */
+}
+
+.box p {
+  font-size: 14px;
+  color: #555;
+  line-height: 1.5;
+  margin: 0;
+  word-break: break-word; /* ensures long words wrap */
+  white-space: normal;
+  overflow-wrap: anywhere; /* breaks even inside long text */
+}

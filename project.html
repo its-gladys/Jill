@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gladys Jill Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h2 class="logo">Gladys Jill</h2>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="certificate.html">Certicates</a>
+      <a href="experience.html">Experience</a>
+      <a href="project">Project</a>
+      <a href="contact.html" class="contact-btn">Contact</a>
+    </nav>
+  </header>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Projects</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    margin: 0;
+    padding: 0;
+  }
+
+  .projects-page {
+    text-align: center;
+    padding: 50px 20px;
+  }
+
+  .projects-page h1 {
+    margin-bottom: 40px;
+    font-size: 2em;
+    color: #333;
+  }
+
+  .projects-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 40px;
+  }
+
+  .project-box {
+    background-color: #fff;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    padding: 20px;
+    width: 320px;
+    text-align: center;
+  }
+
+  .project-box h2 {
+    color: #333;
+    font-size: 1.3em;
+    margin-bottom: 15px;
+  }
+
+  .project-gallery {
+    display: none;
+    margin-top: 15px;
+  }
+
+  .project-gallery img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-top: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  }
+
+  button {
+    margin-top: 10px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1em;
+  }
+
+  button:hover {
+    background-color: #45a049;
+  }
+</style>
+</head>
+<body>
+<div class="projects-page">
+  <h1>My Projects</h1>
+
+  <div class="projects-container">
+    <!-- Project 1 -->
+    <div class="project-box">
+      <h2>Practiced School Experience</h2>
+      <button onclick="toggleGallery('gallery1')">View Photos</button>
+      <div id="gallery1" class="project-gallery">
+        <img src="sung agan.jpg" alt="School Project Photo 1">
+        <img src="42482927.jpg" alt="School Project Photo 2">
+      </div>
+    </div>
+
+    <!-- Project 2 -->
+    <div class="project-box">
+      <h2>Work Immersiom</h2>
+      <button onclick="toggleGallery('gallery2')">View Photos</button>
+      <div id="gallery2" class="project-gallery">
+        <img src="IMG_20250203_115428_385@-1081897490.jpg" alt="Community Project Photo 1">
+        <img src="IMG_20250131_164151_132@1752776493.jpg" alt="Community Project Photo 2">
+      </div>
+</div>
+
+<script>
+  function toggleGallery(id) {
+    const gallery = document.getElementById(id);
+    if (gallery.style.display === "block") {
+      gallery.style.display = "none";
+    } else {
+      gallery.style.display = "block";
+    }
+  }
+</script>
+
+</body>
+</html>

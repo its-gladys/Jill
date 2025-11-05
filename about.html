@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gladys Jill Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h2 class="logo">Gladys Jill</h2>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="certificate.html">Certicates</a>
+      <a href="experience.html">Experience</a>
+      <a href="project.html">Project</a>
+      <a href="contact.html" class="contact-btn">Contact</a>
+    </nav>
+  </header>
+
+  <title>About Me - Gladys Jill</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #fffaf0;
+      margin: 0;
+      padding: 0;
+    }
+
+    /* Container for About Me */
+    .about {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 40px;
+    }
+
+    .about-container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      max-width: 1000px;
+      width: 100%;
+      gap: 40px;
+    }
+
+    /* Left Side (Text + Boxes) */
+    .about-content {
+      flex: 1;
+    }
+
+    .about-content h2 {
+      font-size: 28px;
+      margin-bottom: 10px;
+      color: #333;
+    }
+
+    .about-content p {
+      font-size: 16px;
+      color: #555;
+      margin-bottom: 30px;
+      line-height: 1.6;
+    }
+
+    /* Boxes Section */
+    .experience-boxes {
+      display: flex;
+      gap: 20px;
+      justify-content: flex-start;
+      flex-wrap: wrap;
+    }
+
+    .box {
+    background-color: #fff;
+    border: 2px solid #333;
+    width: 180px;
+    /* height removed so box can expand automatically */
+    padding: 15px; /* added padding for better spacing */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center; /* center text */
+    flex-direction: column; /* make title and text stacked nicely */
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    box-shadow: 2px 2px 8px rgba(0,0,0,0.2);
+    word-wrap: break-word; /* ensures long words wrap */
+}
+
+
+    .box:hover {
+      background: #ffe5c4;
+      transform: scale(1.05);
+    }
+
+    /* Right Side (Photo) */
+    .about-img img {
+      width: 260px;
+      border-radius: 15px;
+      object-fit: cover;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    }
+
+    /* Responsive for smaller screens */
+    @media (max-width: 768px) {
+      .about-container {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .experience-boxes {
+        justify-content: center;
+      }
+
+      .about-img {
+        margin-top: 30px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<section class="about">
+  <div class="about-container">
+
+    <!-- Left Side: Boxes -->
+    <div class="about-content">
+      <h2>About Me</h2>
+      <p>
+        Hi! I’m <strong>Gladys Jill</strong>, an aspiring IT professional passionate about
+        technology, creativity, and innovation.
+      </p>
+
+      <div class="experience-boxes">
+        <div class="box">
+          <h3>🏅 Experience</h3>
+          <p>School-Based Practical Experience 2022-2023</p>
+        </div>
+
+        <div class="box">
+          <h3>💼 Experience</h3>
+          <p>Math-Sci Club, V-Pres. 2022-2023</p>
+        </div>
+
+        <div class="box">
+          <h3>📘 Educational</h3>
+          <p>Bachelor of Science in Information Technology IBA College of Mindanao INC.<br>Batch 2025–2029</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right Side: Image -->
+    <div class="about-img">
+      <img src="IMG_20250306_101202_567@-167149523.jpg" alt="Gladys Jill">
+    </div>
+
+  </div>
+</section>
+
+</body>
+</html>
